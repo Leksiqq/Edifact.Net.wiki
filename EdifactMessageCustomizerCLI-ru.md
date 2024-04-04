@@ -39,3 +39,9 @@ void ConfigHostBuilder(IHostApplicationBuilder builder)
 ## Запуск и параметры командной строки
 
 При запуске скомпилированного приложения без параметров получим краткую инструкцию:
+
+
+
+
+
+[Обзор](Обзор) | [В начало страницы](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactDownloaderCLI-ru#%D0%BA%D0%BB%D0%B0%D1%81%D1%81-edifactdownloadercli)
