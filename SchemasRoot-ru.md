@@ -19,3 +19,6 @@ await host.RunAsync();
 
 
 При трансляции из EDIFACT в XML каждое сообщение записывается в виде XML-документа в отдельный поток. Структура этого документа удовлетворяет XML-схеме, соответствующей этому сообщению. Кастомизированные схемы содержатся в файлах, отличающихся от стандартных наличием суффикса, заданного при кастомизации ([EdifactMessageCustomizer](EdifactMessageCustomizer-ru)). Для использования кастомизированной схемы при вызове трансляторов в опциях задаются словари. Подробнее об этом в описаниях классов опций: [EdifactBuilderOptions](EdifactBuilderOptions-ru), [EdifactParserOptions](EdifactParserOptions-ru), [EdifactMessageVisualizerOptions](EdifactMessageVisualizerOptions-ru).
+
+**Редактировать схемы вручную не приветствуется.**
+
