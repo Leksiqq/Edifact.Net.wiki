@@ -44,4 +44,4 @@ void ConfigHostBuilder(IHostApplicationBuilder builder)
 
 
 
-[Обзор](Обзор) | [В начало страницы](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactDownloaderCLI-ru#%D0%BA%D0%BB%D0%B0%D1%81%D1%81-edifactdownloadercli)
+[Обзор](Обзор) | [В начало страницы](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactMessageCustomizerCLI-ru#%D0%BA%D0%BB%D0%B0%D1%81%D1%81-edifactmessagecustomizercli)
