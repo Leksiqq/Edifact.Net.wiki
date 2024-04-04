@@ -7,9 +7,9 @@
 HostApplicationBuilder builder = Host.CreateApplicationBuilder(args);
 ...
 // for local file
-builder.Services.AddKeyedTransient<IStreamFactory, LocalFileStreamFactory>("file");
+builder.Services.AddKeyedSingleton<IStreamFactory, LocalFileStreamFactory>("file");
 // for Amazon s3 (not included, implement it yourself)
-builder.Services.AddKeyedTransient<IStreamFactory, S3StreamFactory>("s3"); 
+builder.Services.AddKeyedSingleton<IStreamFactory, S3StreamFactory>("s3"); 
 ...
 IHost host = builder.Build();
 await host.RunAsync();
