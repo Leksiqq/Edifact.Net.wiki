@@ -201,3 +201,5 @@
   </SG19>
 </MESSAGE>
 ````
+
+[Обзор](Обзор) | [В начало страницы](https://github.com/Leksiqq/Edifact.Net/wiki/SchemasRoot-ru#%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3-xml-%D1%81%D1%85%D0%B5%D0%BC)
