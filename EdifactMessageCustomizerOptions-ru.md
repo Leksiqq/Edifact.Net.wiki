@@ -6,3 +6,5 @@
 
 - `public string? SchemasUri { get; set; }` - `Uri` [каталога XML-схем EDIFACT](SchemasRoot-ru).
 - `public string? ScriptUri { get; set; }` - `Uri` [скрипта кастомизации](CustomizerScript-ru).
+
+[Обзор](Обзор)
