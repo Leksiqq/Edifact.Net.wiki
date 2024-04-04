@@ -10,3 +10,20 @@ using Net.Leksi.Edifact;
 await EdifactDownloaderCLI.RunAsync(args);
 
 ````
+
+Если, например, требуется развернуть рабочую среду непосредственно в облаке, то нужно использовать дополнительные аргументы:
+````
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Hosting;
+using Net.Leksi.Edifact;
+using Net.Leksi.Streams;
+
+await EdifactDownloaderCLI.RunAsync(args, ConfigHostBuilder);
+
+void ConfigHostBuilder(IHostApplicationBuilder builder)
+{
+    builder.Services.AddKeyedSingleton<IStreamFactory, S3FileStreamFactory>("s3");
+}
+
+````
+После этого можно использовать `Uri` типа: `s3://bucket/path`.
