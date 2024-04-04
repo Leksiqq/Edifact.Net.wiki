@@ -49,4 +49,4 @@ void ConfigHostBuilder(IHostApplicationBuilder builder)
 В качестве демонстрации установим спецификацию сообщения `IFCSUM` из директории `D97B`:
 ![2024-04-04_17-22-44](https://github.com/Leksiqq/Edifact.Net/assets/103742789/335920b9-1be6-4ca4-913d-44c5d030eaf8)
 
-[Обзор](Обзор)
+[Обзор](Обзор)  [В начало страницы](https://github.com/Leksiqq/Edifact.Net/wiki/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80#netleksiedifact)
