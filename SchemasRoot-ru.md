@@ -1,0 +1,21 @@
+# Каталог XML-схем
+
+Все действия требуют задания в опциях вызова указания корневого каталога, содержащего XML-схемы. Он может быть размещён локально или нет. Для доступа необходимо реализовать интерфейс `IStreamFactory` из пакета [Net.Leksi.Streams.Abstraction](https://www.nuget.org/packages/Net.Leksi.Streams.Abstraction/) и подключить его с ключом, соответствующим схеме Uri в конфигурации сервисов приложения. Для локальных файлов такая реализация [LocalFileStreamFactory](LocalFileStreamFactory-ru) входит в данную библиотеку.
+
+### Пример
+````
+HostApplicationBuilder builder = Host.CreateApplicationBuilder(args);
+...
+// for local file
+builder.Services.AddKeyedTransient<IStreamFactory, LocalFileStreamFactory>("file");
+// for Amazon s3 (not included, implement it yourself)
+builder.Services.AddKeyedTransient<IStreamFactory, S3StreamFactory>("s3"); 
+...
+IHost host = builder.Build();
+await host.RunAsync();
+
+
+````
+
+
+При трансляции из EDIFACT в XML каждое сообщение записывается в виде XML-документа в отдельный поток. Структура этого документа удовлетворяет XML-схеме, соответствующей этому сообщению. 
