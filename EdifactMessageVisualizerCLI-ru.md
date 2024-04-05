@@ -5,7 +5,7 @@
 ## Методы
 - `public static async Task RunAsync(string[] args, Action<IHostApplicationBuilder>? configHostBuilder = null, Action<IServiceProvider>? configApp = null)` - вызывается при запуске исполняемого файла и выполняет всю работу. 
 
-В случае формирования рабочей среды в локальной файловой системе дополнительных действий не требуется. То есть, при использовании операторов верхнего уровня, весь код приложения выглядит так:
+В случае, когда каталог XML-схем EDIFACT находится в локальной файловой системе и результат нужно поместить в локальную файловую систему, дополнительных действий не требуется. То есть, при использовании операторов верхнего уровня, весь код приложения выглядит так:
 ````
 using Net.Leksi.Edifact;
 
@@ -13,7 +13,7 @@ await EdifactMessageVisualizerCLI.RunAsync(args);
 
 ````
 
-Если, например, каталог XML-схема EDIFACT находится в облаке, или/и результат нужно поместить непосредственно в облако, то нужно использовать дополнительные аргументы:
+Если, например, каталог XML-схем EDIFACT находится в облаке, или/и результат нужно поместить непосредственно в облако, то нужно использовать дополнительные аргументы:
 ````
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
@@ -35,3 +35,7 @@ void ConfigHostBuilder(IHostApplicationBuilder builder)
 ## Запуск и параметры командной строки
 
 При запуске скомпилированного приложения без параметров получим краткую инструкцию:
+![2024-04-05_11-42-14](https://github.com/Leksiqq/Edifact.Net/assets/103742789/0cf60523-9518-4197-9504-4b98c6f61c85)
+
+
+[Обзор](Обзор) | [В начало страницы](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactMessageCustomizerCLI-ru#%D0%BA%D0%BB%D0%B0%D1%81%D1%81-edifactmessagecustomizercli)
