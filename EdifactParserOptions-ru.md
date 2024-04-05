@@ -4,7 +4,7 @@
 
 ## Свойства
 
-- `public string? SchemasUri { get; set; }` - `Uri` [каталога XML-схем EDIFACT](SchemasRoot-ru).
+- `public string? SchemasUri { get; set; }` - `Uri`-строка [каталога XML-схем EDIFACT](SchemasRoot-ru).
 - `public Encoding? Encoding { get; set; } = Encoding.UTF8;` - кодировка входного потока, которая будет использована, если не удастся вычислить кодировку из заголовка сессии.
 - `public bool? IsStrict { get; set; }` - указание на строгость к соблюдению правил формата EDIFACT.
 - `public Dictionary<string, string>? MessagesSuffixes { get; set; }` - указание на необходимость использования кастомизированных версий типов сообщений с указанными суффиксами. Ключи - типы сообщений, значения - суффиксы. Например: 
@@ -17,7 +17,7 @@ options.MessagesSuffixes = new Dictionary<string, string>()
 };
 ...
 ````
-- `public Stream? Input { get; set; }`
-- `public int? BufferSize { get; set; }`
+- `public Stream? Input { get; set; }` - входной поток данных сессии.
+- `public int? BufferSize { get; set; }` - необязательный параметр, размер внутреннего буфера токенайзера. Возможно, влияет на скорость трансляции.
 
 [Обзор](Обзор)
