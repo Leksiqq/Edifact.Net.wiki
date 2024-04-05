@@ -32,5 +32,17 @@ DTM+137:202010271135:203'
 Элемент аннотации `<xs:appinfo eu:name="suffix">...</xs:appinfo>` задаёт суффикс для кастомизированной схемы. Для приведённого выше примера файл кастомизированной схемы получит имя `IFCSUM.2.xsd` и будет расположен в том же каталоге, что и стандартный файл `IFCSUM.xsd`.
 
 
+## Редактирование элементов данных
+После аннотации с описанием самого скрипта следуют инструкции редактирования элементов данных.
+````
+<xs:complexType name="{ИМЯ_ЭЛЕМЕНТА_ДАННЫХ}">
+  <xs:simpleContent>
+    <xs:restriction base="eu:D" [eu:action="clearEnumerations"]>
+Content: ([annotation](https://www.w3.org/TR/xmlschema-1/#element-annotation)?, ([simpleType](https://www.w3.org/TR/xmlschema-1/#element-simpleType)?, ([minExclusive](https://www.w3.org/TR/2004/REC-xmlschema-2-20041028/datatypes.html#element-minExclusive) | [minInclusive](https://www.w3.org/TR/2004/REC-xmlschema-2-20041028/datatypes.html#element-minInclusive) | [maxExclusive](https://www.w3.org/TR/2004/REC-xmlschema-2-20041028/datatypes.html#element-maxExclusive) | [maxInclusive](https://www.w3.org/TR/2004/REC-xmlschema-2-20041028/datatypes.html#element-maxInclusive) | [totalDigits](https://www.w3.org/TR/2004/REC-xmlschema-2-20041028/datatypes.html#element-totalDigits) | [fractionDigits](https://www.w3.org/TR/2004/REC-xmlschema-2-20041028/datatypes.html#element-fractionDigits) | [length](https://www.w3.org/TR/2004/REC-xmlschema-2-20041028/datatypes.html#element-length) | [minLength](https://www.w3.org/TR/2004/REC-xmlschema-2-20041028/datatypes.html#element-minLength) | [maxLength](https://www.w3.org/TR/2004/REC-xmlschema-2-20041028/datatypes.html#element-maxLength) | [enumeration](https://www.w3.org/TR/2004/REC-xmlschema-2-20041028/datatypes.html#element-enumeration) | [whiteSpace](https://www.w3.org/TR/2004/REC-xmlschema-2-20041028/datatypes.html#element-whiteSpace) | [pattern](https://www.w3.org/TR/2004/REC-xmlschema-2-20041028/datatypes.html#element-pattern))*))
+    </xs:restriction>
+  </xs:simpleContent>
+</xs:complexType>
+````
+
 
 [Обзор](Обзор) | [В начало страницы](https://github.com/Leksiqq/Edifact.Net/wiki/CustomizerScript-ru#%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D1%81%D0%BA%D1%80%D0%B8%D0%BF%D1%82%D0%B0-%D0%BA%D0%B0%D1%81%D1%82%D0%BE%D0%BC%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8)
