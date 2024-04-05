@@ -26,7 +26,7 @@ IHost host = builder.Build();
 await host.RunAsync();
 ````
 
-`EdifactParserService.cs`
+`EdifactParserService.cs`:
 ````
 ...
 public class EdifactParserService(IServiceProvider services): BackgroundService
