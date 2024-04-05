@@ -18,6 +18,7 @@ options.MessagesSuffixes = new Dictionary<string, string>()
 ...
 ````
 - `public Stream? Output { get; set; }` - выходной поток данных сессии.
+
 Ниже идут свойства, которые трогать не нужно, так как там уже присвоены стандартные значения. Но чисто теоретически они могут переопределяться.
 - `public char SegmentPartsSeparator { get; set; } = '+';`
 - `public char ComponentPartsSeparator { get; set; } = ':';`
