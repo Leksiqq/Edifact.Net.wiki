@@ -46,6 +46,7 @@ public class EdifactParserService(IServiceProvider services): BackgroundService
             while(!cancellationToken.IsCancellationRequested){
                 options.Input = ...;
                 await parser.ParseAsync(options, cancellationToken);
+                options.Input.Close();
             }
         }
         finally
