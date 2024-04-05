@@ -1,6 +1,6 @@
 # Класс EdifactMessageVisualizerCLI
 
-Заготовка приложения командной строки для визуализации дерева сообщения на уровне сегментов и групп сегментов.
+Заготовка приложения командной строки для визуализации дерева сообщения на уровне сегментов и групп сегментов. Генерирует статический HTML-файл.
 
 ## Методы
 - `public static async Task RunAsync(string[] args, Action<IHostApplicationBuilder>? configHostBuilder = null, Action<IServiceProvider>? configApp = null)` - вызывается при запуске исполняемого файла и выполняет всю работу. 
