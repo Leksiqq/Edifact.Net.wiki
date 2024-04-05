@@ -38,6 +38,20 @@ void ConfigHostBuilder(IHostApplicationBuilder builder)
 ![2024-04-05_11-42-14](https://github.com/Leksiqq/Edifact.Net/assets/103742789/0cf60523-9518-4197-9504-4b98c6f61c85)
 
 - `--schemas-root` - `Uri` [каталога XML-схем EDIFACT](SchemasRoot-ru).
+- `--message` - тип EDIFACT-сообщения, например, IFCSUM.
+- `--directory` - директория EDIFACT-сообщения, например, D97B.
+- `--output` - `Uri` выходного HTML-файла.
+- `--control-agency` - код контролирующего агентства, в данном случае это UN, параметр можно не использовать.
+- `--suffix` - используется для визуализации кастомизированной XML-схемы с указанным суффиксом. При отсутствии визуализирует стандартную XML-схему.
+- `--page-width` - ширина в символах сгенерированного текста, по умолчанию 80.
+
+Выполним визуализацию стандартной и кастомизированной XML-схем для сообщения IFCSUM из директории D97B:
+![2024-04-05_11-56-12](https://github.com/Leksiqq/Edifact.Net/assets/103742789/87af179c-bc72-4871-9029-410f6a1a5ddd)
+
+В результате получим:
+- [визуализация стандартного IFCSUM:D:97B:UN](https://leksiqq.github.io/Edifact/IFCSUM.html)  
+- [визуализация кастомизированного IFCSUM:D:97B:UN](https://leksiqq.github.io/Edifact/IFCSUM.2.html)
+
 
 
 [Обзор](Обзор) | [В начало страницы](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactMessageVisualizerCLI-ru#%D0%BA%D0%BB%D0%B0%D1%81%D1%81-edifactmessagevisualizercli)
