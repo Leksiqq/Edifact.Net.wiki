@@ -58,4 +58,4 @@ public class EdifactParserService(IServiceProvider services): BackgroundService
 }
 ````
 
-[Обзор](Обзор) | [В начало страницы](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactMessageCustomizerCLI-ru#%D0%BA%D0%BB%D0%B0%D1%81%D1%81-edifactmessagecustomizercli)
+[Обзор](Обзор) | [В начало страницы](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactParser-ru#%D0%BA%D0%BB%D0%B0%D1%81%D1%81-edifactparser)
