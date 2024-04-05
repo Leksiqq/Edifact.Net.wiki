@@ -40,7 +40,9 @@ void ConfigHostBuilder(IHostApplicationBuilder builder)
 
 Все параметры так или иначе соответствуют свойствам в классе [EdifactParserOptions](EdifactParserOptions-ru), так что подробности опустим.
 
-![2024-04-05_13-17-20](https://github.com/Leksiqq/Edifact.Net/assets/103742789/967f257e-2f9d-4343-801a-37c5aad92183)
+Выполним трансляцию одной сессии: 
+![2024-04-05_13-19-13](https://github.com/Leksiqq/Edifact.Net/assets/103742789/41b12a93-fb8d-49e8-8317-f0311400728e)
 
+XML-файлы сообщений появились.
 
 [Обзор](Обзор) | [В начало страницы](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactMessageCustomizerCLI-ru#%D0%BA%D0%BB%D0%B0%D1%81%D1%81-edifactmessagecustomizercli)
