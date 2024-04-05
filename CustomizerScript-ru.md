@@ -29,3 +29,8 @@ BGM+712+SF-01987041+22'
 DTM+137:202010271135:203'
 
 ````
+Элемент аннотации `<xs:appinfo eu:name="suffix">...</xs:appinfo>` задаёт суффикс для кастомизированной схемы. Для приведённого выше примера файл кастомизированной схемы получит имя `IFCSUM.2.xsd` и будет расположен в том же каталоге, что и стандартный файл `IFCSUM.xsd`.
+
+
+
+[Обзор](Обзор) | [В начало страницы](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactMessageCustomizerCLI-ru#%D0%BA%D0%BB%D0%B0%D1%81%D1%81-edifactmessagecustomizercli)
