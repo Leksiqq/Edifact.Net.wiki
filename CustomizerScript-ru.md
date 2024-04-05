@@ -67,7 +67,7 @@ DTM+137:202010271135:203'
 
 Ниже приведены ссылки на скрипт и визуализации стандартной и кастомизированной схем.
 - [скрипт](script.IFCSUM.D97B.2.xsd) 
-- [стандартный IFCSUM:D:97B:UN](IFCSUM.xsd)  
-- [кастомизированный IFCSUM:D:97B:UN](IFCSUM.2.xsd)
+- [визуализация стандартного IFCSUM:D:97B:UN](IFCSUM.html)  
+- [визуализация кастомизированного IFCSUM:D:97B:UN](IFCSUM.2.html)
 
 [Обзор](Обзор) | [В начало страницы](https://github.com/Leksiqq/Edifact.Net/wiki/CustomizerScript-ru#%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D1%81%D0%BA%D1%80%D0%B8%D0%BF%D1%82%D0%B0-%D0%BA%D0%B0%D1%81%D1%82%D0%BE%D0%BC%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8)
