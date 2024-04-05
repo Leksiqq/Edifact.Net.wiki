@@ -38,4 +38,4 @@ void ConfigHostBuilder(IHostApplicationBuilder builder)
 ![2024-04-05_11-42-14](https://github.com/Leksiqq/Edifact.Net/assets/103742789/0cf60523-9518-4197-9504-4b98c6f61c85)
 
 
-[Обзор](Обзор) | [В начало страницы](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactMessageCustomizerCLI-ru#%D0%BA%D0%BB%D0%B0%D1%81%D1%81-edifactmessagecustomizercli)
+[Обзор](Обзор) | [В начало страницы](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactMessageVisualizerCLI-ru#%D0%BA%D0%BB%D0%B0%D1%81%D1%81-edifactmessagevisualizercli)
