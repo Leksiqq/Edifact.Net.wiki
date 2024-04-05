@@ -20,4 +20,4 @@ options.MessagesSuffixes = new Dictionary<string, string>()
 - `public Stream? Input { get; set; }` - входной поток данных сессии.
 - `public int? BufferSize { get; set; }` - необязательный параметр, размер внутреннего буфера токенайзера. Возможно, влияет на скорость трансляции.
 
-[Обзор](Обзор)
+[Обзор](Обзор) | [В начало страницы](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactMessageCustomizerCLI-ru#%D0%BA%D0%BB%D0%B0%D1%81%D1%81-edifactmessagecustomizercli)
