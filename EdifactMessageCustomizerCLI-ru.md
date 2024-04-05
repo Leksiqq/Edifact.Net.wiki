@@ -43,7 +43,8 @@ void ConfigHostBuilder(IHostApplicationBuilder builder)
 
 ![2024-04-04_18-59-55](https://github.com/Leksiqq/Edifact.Net/assets/103742789/9a581e9e-6d9b-4555-b210-c06326f9843f)
 
-
+- `--schemas-root` - `Uri` [каталога XML-схем EDIFACT](SchemasRoot-ru).
+- `--script` - `Uri` [скрипта кастомизации](CustomizerScript-ru).
 
 
 [Обзор](Обзор) | [В начало страницы](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactMessageCustomizerCLI-ru#%D0%BA%D0%BB%D0%B0%D1%81%D1%81-edifactmessagecustomizercli)
