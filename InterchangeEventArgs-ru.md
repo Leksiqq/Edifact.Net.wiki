@@ -1,5 +1,5 @@
 # Класс InterchangeEventArgs
-Аргумент обработчика события [InterchangeEventHandler](InterchangeEventHandler-ru).
+Аргумент обработчика события [InterchangeEventHandler](InterchangeEventHandler-ru) - начало или конец сессии.
 
 ## Свойства
 - `public EventKind EventKind { get; internal set; }` - указание на начало или конец сессии (см. [EventKind](EventKind-ru)).
