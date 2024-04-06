@@ -56,4 +56,4 @@ As a result we get:
 
 
 
-[Review](Review) | [To the top of the page](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactMessageVisualizerCLI-en#edifactmessagevisualizercli-class)
+[Review](Review) | [To the top of the page](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactMessageVisualizerCLI-en#class-edifactmessagevisualizercli)
