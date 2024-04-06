@@ -1,6 +1,6 @@
 **Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
 
-# InterchangeEventHandler delegate
+# Delegate InterchangeEventHandler 
 
 Session start and end event handler.
 
