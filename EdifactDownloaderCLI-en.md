@@ -48,6 +48,6 @@ When running a compiled application without parameters, we get brief instruction
 - `--proxy` - sets the `Url` of the proxy server if necessary.
 
 As a demonstration, let's install the `IFCSUM` message specification from the `D97B` directory:
-![2024-04-04_17-22-44](https://github.com/Leksiqq/Edifact.Net/assets/103742789/335920b9-1be6-4ca4-913d-44c5d030eaf8)
+![2024-04-06_14-22-12](https://github.com/Leksiqq/Edifact.Net/assets/103742789/480ac328-332d-4773-9f7f-5d673da95909)
 
 [Review](Review) | [To the top of the page](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactDownloaderCLI-en#class-edifactdownloadercli)
