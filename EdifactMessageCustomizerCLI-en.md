@@ -1,6 +1,6 @@
 **Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
 
-#EdifactMessageCustomizerCLI class
+# Class EdifactMessageCustomizerCLI
 
 Preparing a command line application for editing the specification of a standard message for the needs of an agreed exchange between specific parties. This includes reducing the set of segments used and changing data limits.
 
