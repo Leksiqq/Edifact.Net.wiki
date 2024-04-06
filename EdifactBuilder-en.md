@@ -1,6 +1,6 @@
 **Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
 
-#EdifactBuilder class
+# Class EdifactBuilder 
 
 Translator class from XML to EDIFACT. When used, must be registered as a service in the dependency injection system. Also expects that the interface [Net.Leksi.IStreamFactory](IStreamFactory-en) is registered.
 
