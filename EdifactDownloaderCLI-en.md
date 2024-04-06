@@ -1,6 +1,6 @@
 **Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
 
-#EdifactDownloaderCLI class
+# Class EdifactDownloaderCLI
 
 Preparing a command line application for downloading specifications from [UNECE](https://unece.org/) and converting them into a set of XML schemas, which are then used both as a grammar and to check data constraints and structure for the translator between formats.
 
@@ -50,4 +50,4 @@ When running a compiled application without parameters, we get brief instruction
 As a demonstration, let's install the `IFCSUM` message specification from the `D97B` directory:
 ![2024-04-04_17-22-44](https://github.com/Leksiqq/Edifact.Net/assets/103742789/335920b9-1be6-4ca4-913d-44c5d030eaf8)
 
-[Review](Review) | [To the top of the page](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactDownloaderCLI-en#edifactdownloadercli-class)
+[Review](Review) | [To the top of the page](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactDownloaderCLI-en#class-edifactdownloadercli)
