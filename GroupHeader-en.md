@@ -1,6 +1,6 @@
 **Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
 
-# GroupHeader class
+# Class GroupHeader 
 
 The functional group header corresponds to the `UNG` segment.
 
