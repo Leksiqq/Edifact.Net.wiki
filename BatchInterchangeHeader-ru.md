@@ -4,7 +4,7 @@
 
 ## Свойства
 
-- `public SyntaxIdentifier SyntaxIdentifier { get; }` - соответствует типу `S001` в позиции `010`. *Обязательное*.
+- `public SyntaxIdentifier SyntaxIdentifier { get; }` - соответствует типу `S001` в позиции `010`. **Обязательное**.
 - `public PartyIdentification? Sender { get; set; }` - соответствует типу `S002` в позиции `020`. *Обязательное*.
 - `public PartyIdentification? Recipient { get; set; }` - соответствует типу `S003` в позиции `030`. *Обязательное*.
 - `public DateTimeOfEvent? DateAndTimeOfPreparation { get; set; }` - соответствует типу `S004` в позиции `040`. *Обязательное*.
