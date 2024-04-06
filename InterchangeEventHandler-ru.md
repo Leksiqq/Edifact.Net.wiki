@@ -2,7 +2,7 @@
 
 Обработчик событий начала и конца сессии.
 
-`public delegate void InterchangeEventHandler(object? sender, InterchangeEventArgs args);`
+- `public delegate void InterchangeEventHandler(object? sender, InterchangeEventArgs args);`
 
 (см. [InterchangeEventArgs](InterchangeEventArgs-ru))
 
