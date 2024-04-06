@@ -1,6 +1,6 @@
 **Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
 
-# SyntaxIdentifier class
+# Class SyntaxIdentifier 
 
 The class corresponding to the system composite type `S001`.
 
