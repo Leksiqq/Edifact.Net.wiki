@@ -8,4 +8,12 @@
 - `public string? Time { get; set; }` - соответствует типам `0019`, `0314`. **Обязательное** для `S004`.
 - `public string? UtcOffset { get; set; }` - соответствует типам *не используется*, `0336`.
 
+## Конструкторы
+- `public DateTimeOfEvent()` - создаёт экземпляр на основе текущего момента.
+- `public DateTimeOfEvent(DateTime dateTime)` - создаёт экземпляр на основе аргумента.
+
+## Методы
+- `public void Set(DateTime dateTime)` - устанавливает значения на основе аргумента.
+- `public DateTime ToDateTime()` - возвращает значение типа `DateTime`.
+
 [Обзор](Обзор)
