@@ -1,6 +1,6 @@
 **Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
 
-# DialogueReference class
+# Class DialogueReference 
 
 A class corresponding to the system composite type `S302`.
 
