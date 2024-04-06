@@ -61,4 +61,4 @@ public class EdifactParserService(IServiceProvider services): BackgroundService
 }
 ````
 
-[Review](Review) | [To the top of the page](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactParser-en#%class-edifactparser)
+[Review](Review) | [To the top of the page](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactParser-en#class-edifactparser)
