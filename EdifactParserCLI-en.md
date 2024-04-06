@@ -1,6 +1,6 @@
 **Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
 
-# EdifactParserCLI class
+# Class EdifactParserCLI
 
 Preparing a command line application for translation from EDIFACT to XML. Can be used to translate from an EDIFACT file to XML files of translated messages (each message in a separate file), placed in a specified target directory. File names are assigned from data element `0062` of the `UNH` message header. Applies only to batch sessions.
 
@@ -47,4 +47,4 @@ Let's translate one session:
 
 XML message files have appeared.
 
-[Review](Review) | [To the top of the page](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactParserCLI-en#edifactparsercli-class)
+[Review](Review) | [To the top of the page](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactParserCLI-en#class-edifactparsercli)
