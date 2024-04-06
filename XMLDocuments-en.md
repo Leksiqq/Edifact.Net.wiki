@@ -204,4 +204,4 @@ The structure of a particular message type is described by the corresponding sta
 </MESSAGE>
 ````
 
-[Review](Review) | [To the top of the page](https://github.com/Leksiqq/Edifact.Net/wiki/XMLDocuments-en#Structur-of-xml-documents)
+[Review](Review) | [To the top of the page](https://github.com/Leksiqq/Edifact.Net/wiki/XMLDocuments-en#structure-of-xml-documents)
