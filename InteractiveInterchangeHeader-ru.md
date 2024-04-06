@@ -11,7 +11,7 @@
 - `public Identification? DialogueIdentification { get; set; }` - соответствует типу `S305` в позиции `050`. (см. [Identification](Identification-ru))
 - `public PartyIdentification? Sender { get; set; }` - соответствует типу `S002` в позиции `060`. (см. [PartyIdentification](PartyIdentification-ru))
 - `public PartyIdentification? Recipient { get; set; }` - соответствует типу `S003` в позиции `070`. (см. [PartyIdentification](PartyIdentification-ru))
-- `public DateTimeOfEvent? DateAndTimeOfInitiation { get; set; }` - соответствует типу `S300` в позиции `080`. (см. [PartyIdentification](PartyIdentification-ru))
+- `public DateTimeOfEvent? DateAndTimeOfInitiation { get; set; }` - соответствует типу `S300` в позиции `080`. (см. [DateTimeOfEvent](DateTimeOfEvent-ru))
 - `public string? DuplicateIndicator { get; set; }` - соответствует типу `0325` в позиции `090`.
 - `public string? TestIndicator { get; set; }` - соответствует типу `0035` в позиции `100`.
 
