@@ -48,7 +48,7 @@ When running a compiled application without parameters, we get brief instruction
 - `--page-width` - width in characters of the generated text, default 80.
 
 Let's visualize standard and custom XML schemas for the IFCSUM message from the D97B directory:
-![2024-04-05_11-56-12](https://github.com/Leksiqq/Edifact.Net/assets/103742789/87af179c-bc72-4871-9029-410f6a1a5ddd)
+![2024-04-06_14-36-48](https://github.com/Leksiqq/Edifact.Net/assets/103742789/390adbe6-3d38-4836-a4f7-82471d67c79b)
 
 As a result we get:
 - [visualization of standard IFCSUM:D:97B:UN](https://leksiqq.github.io/Edifact/IFCSUM.html)
