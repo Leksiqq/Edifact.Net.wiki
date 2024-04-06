@@ -1,6 +1,6 @@
 **Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
 
-# BatchMessageHeader class
+# Class BatchMessageHeader 
 
 The packet session message header corresponds to the `UNH` segment.
 
