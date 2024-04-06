@@ -1,6 +1,6 @@
 **Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
 
-# MessageIdentification class
+# Class MessageIdentification 
 
 The class corresponding to the system composite types `S009`, `S306` is also used for the combination of components `0038`, `0051` and `S008` of the `UNG` segment (function group header). In the property descriptions, the types are listed in the same order.
 
