@@ -35,7 +35,7 @@ The structure of XML documents is described [Here](XMLDocuments-en).
 
 ## Contents of the library
 ### Obtaining specifications
-* [EdifactDownloaderCLI](EdifactDownloaderCLI-en) - preparation of a command line application for downloading specifications from the site [UNECE](https://unece.org/) with their conversion into a set of XML schemas, which are subsequently used as a *grammar *, and to check data and structure restrictions for the translator between formats.
+* [EdifactDownloaderCLI](EdifactDownloaderCLI-en) - preparation of a command line application for downloading specifications from the site [UNECE](https://unece.org/) with their conversion into a set of XML schemas, which are subsequently used as a *grammar*, and to check data and structure restrictions for the translator between formats.
 ### XML structure
 * [Structure of XML documents](XMLDocuments-en).
 ### Customization
