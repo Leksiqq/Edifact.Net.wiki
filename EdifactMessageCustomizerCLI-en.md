@@ -42,7 +42,7 @@ The `configApp` argument should be used if any additional configuration of the a
 
 When running a compiled application without parameters, we get brief instructions:
 
-![2024-04-04_18-59-55](https://github.com/Leksiqq/Edifact.Net/assets/103742789/9a581e9e-6d9b-4555-b210-c06326f9843f)
+![2024-04-06_14-28-42](https://github.com/Leksiqq/Edifact.Net/assets/103742789/0aace1bf-27a5-4f96-a7dd-367da0bfd4f4)
 
 - `--schemas-root` - `Uri` [EDIFACT XML schema directory](SchemasRoot-en).
 - `--script` - `Uri` [customization script](CustomizerScript-en).
