@@ -37,7 +37,7 @@ The `configApp` argument should be used if any additional configuration of the a
 ## Launch and command line options
 
 When running a compiled application without parameters, we get brief instructions:
-![2024-04-04_16-18-16](https://github.com/Leksiqq/Edifact.Net/assets/103742789/d08368d5-776c-42b3-a746-6e6a84db5696)
+![2024-04-06_14-19-17](https://github.com/Leksiqq/Edifact.Net/assets/103742789/b4129ccc-32dd-43fb-b338-9d4707f1b6c3)
 
 - `--schemas-root` - `Uri` [EDIFACT XML schema directory](SchemasRoot-en).
 - `--message` - the type of message whose specification you want to receive; if you use `#` instead of type, then no type will be loaded, but service schemas will be installed; If you do not use this parameter, all types of messages will be loaded.
