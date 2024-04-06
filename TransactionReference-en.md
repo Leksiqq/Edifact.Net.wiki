@@ -1,6 +1,6 @@
 **Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
 
-# TransactionReference class
+# Class TransactionReference 
 
 A class corresponding to the system composite type `S303`.
 
