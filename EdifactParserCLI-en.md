@@ -43,7 +43,7 @@ When running a compiled application without parameters, we get brief instruction
 All parameters in one way or another correspond to properties in the [EdifactParserOptions](EdifactParserOptions-en) class, so we will omit the details.
 
 Let's translate one session:
-![2024-04-05_13-19-13](https://github.com/Leksiqq/Edifact.Net/assets/103742789/41b12a93-fb8d-49e8-8317-f0311400728e)
+![2024-04-06_14-43-14](https://github.com/Leksiqq/Edifact.Net/assets/103742789/39839490-984c-480f-8e21-35d5629d042e)
 
 XML message files have appeared.
 
