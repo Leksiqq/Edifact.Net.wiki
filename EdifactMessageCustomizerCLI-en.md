@@ -48,4 +48,4 @@ When running a compiled application without parameters, we get brief instruction
 - `--script` - `Uri` [customization script](CustomizerScript-en).
 
 
-[Review](Review) | [To the top of the page](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactMessageCustomizerCLI-en#edifactmessagecustomizercli-class)
+[Review](Review) | [To the top of the page](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactMessageCustomizerCLI-en#class-edifactmessagecustomizercli)
