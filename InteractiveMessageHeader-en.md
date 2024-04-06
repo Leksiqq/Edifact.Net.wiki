@@ -1,6 +1,6 @@
 **Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
 
-# InteractiveMessageHeader class
+# Class InteractiveMessageHeader 
 
 The interactive session message header corresponds to the `UIH` segment.
 
