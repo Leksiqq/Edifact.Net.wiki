@@ -1,6 +1,6 @@
 **Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
 
-# DateTimeOfEvent class
+# Class DateTimeOfEvent 
 
 Class corresponding to system composite types `S004`, `S300`. In the property descriptions, the types are listed in the same order.
 
