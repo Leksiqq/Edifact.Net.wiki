@@ -1,6 +1,6 @@
 **Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
 
-# MessageEventArgs class
+# Class MessageEventArgs 
 Event handler argument [MessageEventHandler](MessageEventHandler-en) - the beginning or end of the message.
 
 ## Properties
