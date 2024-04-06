@@ -1,6 +1,6 @@
 **Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
 
-# PartyIdentification class
+# Class PartyIdentification 
 
 Class corresponding to system composite types `S002`, `S003`, `S006`, `S007`. In the property descriptions, the types are listed in the same order.
 
