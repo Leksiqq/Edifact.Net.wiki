@@ -5,7 +5,7 @@ The **Net.Leksi.Edifact** library is designed to convert messages from the EDIFA
 
 All classes are contained in the `Net.Leksi.Edifact` namespace.
 
-[Library composition](https://github.com/Leksiqq/Edifact.Net/wiki/Review#contents-of-the-library)
+[Contents of the library](https://github.com/Leksiqq/Edifact.Net/wiki/Review#contents-of-the-library)
 
 The following functionality is available.
 
