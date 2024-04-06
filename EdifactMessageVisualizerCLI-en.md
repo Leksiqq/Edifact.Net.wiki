@@ -1,6 +1,6 @@
 **Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
 
-#EdifactMessageVisualizerCLI class
+# Class EdifactMessageVisualizerCLI
 
 A command line application template for visualizing the message tree at the level of segments and segment groups. Generates a static HTML file.
 
