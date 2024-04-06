@@ -38,7 +38,7 @@ The `configApp` argument should be used if any additional configuration of the a
 ## Launch and command line options
 
 When running a compiled application without parameters, we get brief instructions:
-![2024-04-05_13-07-21](https://github.com/Leksiqq/Edifact.Net/assets/103742789/a4c38847-0c57-468d-b327-f0675c7f0f18)
+![2024-04-06_14-40-06](https://github.com/Leksiqq/Edifact.Net/assets/103742789/8b1ad57e-9897-403e-a8f7-259ac57f4225)
 
 All parameters in one way or another correspond to properties in the [EdifactParserOptions](EdifactParserOptions-en) class, so we will omit the details.
 
