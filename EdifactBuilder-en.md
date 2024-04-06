@@ -13,4 +13,4 @@ Translator class from XML to EDIFACT. When used, must be registered as a service
 - `public async Task EndGroupAsync()` - closes the currently open functional group.
 - `public async Task EndInterchangeAsync()` - closes the current session.
 
-[Review](Review) | [To the top of the page](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactBuilder-en#edifactbuilder-class)
+[Review](Review) | [To the top of the page](https://github.com/Leksiqq/Edifact.Net/wiki/EdifactBuilder-en#class-edifactbuilder)
