@@ -4,7 +4,7 @@
 
 It is a set of possible values of the properties of the same name [InterchangeEventArgs](InterchangeEventArgs-en), [GroupEventArgs](GroupEventArgs-en), [MessageEventArgs](MessageEventArgs-en). Indicates the start or end of the corresponding broadcast state.
 
-##Values
+## Values
 - `Begin`
 - `End`
 
