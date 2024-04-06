@@ -37,7 +37,7 @@ The `configApp` argument should be used if any additional configuration of the a
 ## Launch and command line options
 
 When running a compiled application without parameters, we get brief instructions:
-![2024-04-05_11-42-14](https://github.com/Leksiqq/Edifact.Net/assets/103742789/0cf60523-9518-4197-9504-4b98c6f61c85)
+![2024-04-06_14-31-47](https://github.com/Leksiqq/Edifact.Net/assets/103742789/10438a2d-0a99-4352-951a-672f55a93743)
 
 - `--schemas-root` - `Uri` [EDIFACT XML schema directory](SchemasRoot-en).
 - `--message` - EDIFACT message type, for example, IFCSUM.
